@@ -12,7 +12,7 @@ Emerging cloud/infrastructure engineer with a C/C++ foundation from 42 Lisboa, t
 
 ## SKILLS
 
-- **Cloud & IaC (learning):** Terraform, Kubernetes, AWS
+- **Cloud & Infrastructure as Code (learning):** Terraform, Kubernetes, AWS
 - **Infrastructure:** Linux, Docker, Networking, TLS/HTTPS, SSH, systemd
 - **CI/CD & Automation:** GitHub Actions, Git, Shell Scripting
 - **Languages:** C, C++, Python, Bash
