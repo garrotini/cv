@@ -90,11 +90,11 @@
 %-----------SUMMARY-----------
 \section{Summary}
   \small{
-    Emerging cloud/infrastructure engineer trained at 42 Lisboa with a C/C++ foundation.
-    Builds and runs Linux-first infrastructure hands-on: a from-scratch container stack
-    (Docker, Compose, NGINX, MariaDB, TLS), a self-hosted home lab, and a Hugo site deployed
-    automatically by GitHub Actions to GitHub Pages. Currently extending this work with
-    Terraform and Kubernetes, and evaluating AWS vs Azure as the first cloud target.
+    Emerging cloud/infrastructure engineer with a C/C++ foundation from 42 Lisboa,
+    targeting DevOps/SRE roles. Hands-on experience running Linux-based container stacks,
+    automating deployments with GitHub Actions, and provisioning infrastructure with
+    Terraform on AWS and Proxmox. Currently deepening AWS and Kubernetes skills through
+    home-lab and challenges.
   }
 
 %-----------SKILLS-----------
@@ -102,10 +102,10 @@
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
      \textbf{Infrastructure}{: Linux, Docker, Docker Compose, Networking, TLS/HTTPS, SSH, VPN (Tailscale), UFW (Firewall), Self-Hosting, Automation, Shell Scripting, Systemd} \\
-     \textbf{Languages}{: Python, C, C++, Bash} \\
+     \textbf{Languages}{: C, C++, Bash, Python} \\
      \textbf{CI/CD}{: GitHub Actions, GitHub Pages, Hugo} \\
-     \textbf{Tools}{: Git, Make, Tmux, Vim, Rsync, Ollama, OpenCode} \\
-     \textbf{Currently learning}{: Terraform, Podman, Kubernetes, Cloud (evaluating AWS vs Azure)} \\
+     \textbf{Tools}{: git, make, tmux, vim, rsync, ollama, openCode} \\
+     \textbf{Currently learning}{: Terraform, Podman, Kubernetes, AWS} \\
      \textbf{Languages (spoken)}{: Portuguese (native), English (fluent), Spanish (fluent)}
     }}
  \end{itemize}
@@ -113,6 +113,18 @@
 %-----------PROJECTS-----------
 \section{Projects}
     \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Atomity HQ devops-challenge --- AWS + Kubernetes} $|$ \emph{Terraform}}{\href{https://github.com/garrotini/devops-challenge/tree/intern-task-terraform}{github.com/garrotini/devops-challenge}}
+          \resumeItemListStart
+            \resumeItem{Take-home challenge for Atomity HQ: containerized a Python HTTP service (Dockerfile, Kubernetes Deployment/Service with readiness and liveness probes), then provisioned an AWS EC2 host that boots the same image via cloud-init as a systemd-managed container}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{homelab-tf --- Terraform-Managed Proxmox Lab} $|$ \emph{Terraform, Proxmox, Cloud-Init}}{\href{https://github.com/garrotini/homelab-tf}{github.com/garrotini/homelab-tf}}
+          \resumeItemListStart
+            \resumeItem{Built a Terraform module (bpg/proxmox provider) that clones cloud-init templates into three enterprise Linux VMs --- AlmaLinux, openSUSE, Ubuntu Server --- with DHCP networking and SSH key injection}
+          \resumeItemListEnd
 
       \resumeProjectHeading
           {\textbf{inception --- Containerized Web Infrastructure} $|$ \emph{Docker, Compose, NGINX}}{\href{https://github.com/garrotini/inception}{github.com/garrotini/inception}}
@@ -125,18 +137,6 @@
           {\textbf{cgarrote.cc --- Automated Site Deployment} $|$ \emph{Hugo, GitHub Actions, GitHub Pages}}{\href{https://cgarrote.cc}{cgarrote.cc}}
           \resumeItemListStart
             \resumeItem{Push to main builds and deploys the Hugo site to GitHub Pages through GitHub Actions; custom domain with enforced HTTPS, Hugo version pinned so CI matches local}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-          {\textbf{Home Lab --- Containerized Self-Hosted Infrastructure} $|$ \emph{Linux, Docker, Bash}}{}
-          \resumeItemListStart
-            \resumeItem{Built and maintain a Linux server running 7 containerized services for daily use, backed up with rsync}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-          {\textbf{set\_deb12 --- Automated Debian 12 Provisioning} $|$ \emph{Bash, Docker, i3}}{\href{https://github.com/garrotini/set\_deb12}{github.com/garrotini/set\_deb12}}
-          \resumeItemListStart
-            \resumeItem{One-pass setup provisions a fresh Debian 12 VM (Docker Engine, dotfiles), booting on 200--230MB RAM}
           \resumeItemListEnd
 
       \resumeProjectHeading
@@ -153,32 +153,18 @@
   \resumeSubHeadingListStart
 
     \resumeSubheading
-      {Artistic Coordinator --- ``Creative Songwriting''}{2022 -- Present}
-      {Festival Internacional de M\'usica de Set\'ubal}{Set\'ubal}
+      {Musician --- Double Bass, Electric Bass, Composition}{2010 -- Present}
+      {Freelance $|$ Portugal \& International $|$ Holland America Line}{}
       \resumeItemListStart
-        \resumeItem{Coordinate a multi-school creative program end to end: composed and arranged 60+ songs with 3rd/4th grade students, and musically directed the final show at F\'orum Lu\'isa Todi}
-        \resumeItem{Teach and manage the creative process for 250+ students yearly; deliver a deadline-driven production each edition, coordinating classes, teachers, production, staff, musicians and the venue}
+        \resumeItem{Self-employed contractor for 15+ years: negotiated bookings, logistics and scheduling across hundreds of gigs and international tours; performed nightly cruise-ship shows with no retakes, held on-call safety duties, and composed and arranged for instrumental ensembles}
       \resumeItemListEnd
 
     \resumeSubheading
-      {Music Teacher}{2020 -- 2025}
-      {Multiple schools and conservatoires: Sintra, Amadora, Coimbra}{Portugal}
+      {Music Teacher \& Artistic Coordinator}{2020 -- Present}
+      {Schools in Sintra, Amadora, Coimbra $|$ Festival Internacional de M\'usica de Set\'ubal}{}
       \resumeItemListStart
-        \resumeItem{Delivered music education across multiple schools, adapting methods to each group}
-      \resumeItemListEnd
-
-    \resumeSubheading
-      {Showband Bassist}{2017 -- 2019}
-      {Holland America Line}{Europe, US, Caribbean}
-      \resumeItemListStart
-        \resumeItem{Performed live shows nightly with fixed start times and no retakes; held on-call safety duties and onboarded new production shows on 1--2 days' notice}
-      \resumeItemListEnd
-
-    \resumeSubheading
-      {Freelance Musician}{2010 -- Present}
-      {Double Bass, Electric Bass, Composition}{Portugal, International}
-      \resumeItemListStart
-        \resumeItem{Self-employed contractor for 15+ years: negotiated bookings, logistics and scheduling across hundreds of gigs and international tours as sideman; composed and arranged for instrumental ensembles}
+        \resumeItem{Delivered music education across multiple schools and conservatoires, adapting methods to each group}
+        \resumeItem{Coordinate a multi-school creative program end to end: composed and arranged 60+ songs with 3rd/4th grade students, directed the final show at F\'orum Lu\'isa Todi, and manage the creative process for 250+ students yearly}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
