@@ -7,7 +7,7 @@ Copy-paste ready content for LinkedIn, synced with `CV_Carlos_Garrote.md`.
 ## Headline (option B)
 
 ```
-Emerging Cloud & Infrastructure Engineer | Linux, Docker, C/C++ | 42 Lisboa
+Cloud & Infrastructure Engineer | Linux, C/C++, Docker | 42 Lisboa
 ```
 
 ---
@@ -15,27 +15,27 @@ Emerging Cloud & Infrastructure Engineer | Linux, Docker, C/C++ | 42 Lisboa
 ## About
 
 ```
-I break things on my own server so nothing breaks on a production one.
-
-Trained software engineer at 42 Lisboa (C, C++, Linux, networking), building my cloud/infrastructure career the hands-on way: I run a Linux-first home lab on repurposed hardware — a multi-service Docker stack (media, file sync, document pipeline) that I administer over SSH via Tailscale, manage with Portainer, and back up with rsync. At 42 I also built a multi-container WordPress stack from scratch — NGINX, WordPress and MariaDB, each on its own Dockerfile with TLS termination and Docker secrets. Currently extending that lab with Terraform and Kubernetes, and evaluating AWS vs Azure as its first cloud target.
+Trained software engineer at 42 Lisboa (C, C++, Linux, networking), building my cloud/infrastructure career the hands-on way (Linux servers, Proxmox VMs and LXCs, containers, AWS emulation through Floci).
 
 Before tech, I spent 15+ years in professional music: gigging, touring, recording, coordinating a multi-school festival program for 250+ students each year and guiding their creative songwriting ideas, teaching in challenging environments, and performing nightly on cruise ships.
 
-Core skills: Linux, Docker, SSH, VPN (Tailscale), UFW firewall, systemd, shell scripting, Python, C, C++, Git, networking, self-hosting, automation
+Core skills: Linux, C/C++, Bash, Docker, networking
 
-Currently learning: Terraform, Kubernetes, Podman, cloud providers (evaluating AWS vs Azure)
+Currently deepening: Terraform, Kubernetes, AWS, CI/CD, GitHub Actions, cloud-init, Python, Proxmox
+
+I share my projects and challenges on my GitHub repo: github.com/garrotini
 
 Open to DevOps, Cloud Engineering and SRE opportunities — let's connect: cgarrote92@gmail.com | cgarrote.cc
 
 fun/random facts:
 
-- formally trained musician, I play the bass and the double bass
+- formally trained musician, I play the bass and the double bass (and I also compose and arrange music)
 
-- traveled half the world as a musician on a cruise ship
+- traveled half the world as a bass player on a cruise ship
 
 - composed 60+ songs for primary school students over the last 5 years
 
-- designed and built a custom tool cabinet on a 7th-floor apartment balcony
+- designed and built a custom cabinet for my woodworking powertools on a 7th-floor apartment balcony
 
 - composed the company hymn of a multi-national construction enterprise (Zagope) in one morning teambuilding activity
 ```
@@ -54,6 +54,8 @@ LinkedIn banner format). Upload it directly as your profile background.
 - [ ] Paste headline into LinkedIn
 - [ ] Paste About into LinkedIn
 - [ ] Upload banner (`linkedin_banner.jpg`)
-- [ ] Add skills list (Linux, Docker, SSH, VPN, UFW, systemd, shell scripting, Python, C, C++, Git, Tmux, Vim, Networking, Self-Hosting, Automation, Rsync, Podman, Terraform, Kubernetes, GitHub Actions, CI/CD + soft skills)
-- [ ] Featured section: pin inception, website, set_deb12, minishell repos + CV PDF link
+- [ ] Add skills list (Linux, Docker, GitHub Actions, CI/CD, Terraform, Kubernetes, AWS, Proxmox, cloud-init, systemd, SSH, Networking, TLS, Shell Scripting, Python, C, C++, Bash, Git + soft skills)
+- [ ] Featured section: pin devops-challenge, homelab-tf, inception, cgarrote.cc + CV PDF link
 - [ ] Open to Work: DevOps Engineer / Cloud Engineer / SRE — Lisbon, remote, EU
+- [ ] Request 2–3 recommendations (42 peers, festival/teaching colleagues)
+- [ ] Verify profile photo is current and professional
