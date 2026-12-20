@@ -1,0 +1,5 @@
+Sou músico, professor de música, compositor e estudante na 42 Lisboa desde 2024.
+Estou prestes a terminar o Common Core e portanto estou em busca da minha primeira oportunidade profissional na área da Tecnologia.
+Embora a vaga seja para Junior Software Developer, devo admitir a minha natural inclinação para as áreas de DevOps, Cloud, Infrastructure e Cybersecurity.
+Como músico e professor trago comigo uma longa bagagem de experiências e vivências desde percorrer meio mundo como Showband Musician num cruzeiro, ter feito um mergulho cultural de 3 meses na Argentina, tocar em vários teatros e festivais em Portugal e no estrangeiro, ter dado aulas em 2 estabelecimentos prisionais na zona de Sintra, e nos últimos 5 anos escrevi cerca de 60 canções com  60 turmas diferentes através do projeto Escrita Criativa de Canções do Festival Internacional de Música de Setúbal.
+Fun fact: em Junho de 2026 coordenei um evento de teambuilding da empresa Zagope (engenharia civil) onde dinamizei a construção do hino da empresa a partir das ideias e inputs dos funcionários (tal como faço com as crianças da escola, mas desta vez com adultos)
