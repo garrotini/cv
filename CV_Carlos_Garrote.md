@@ -15,8 +15,8 @@ Emerging cloud/infrastructure engineer with a C/C++ foundation from 42 Lisboa, t
 - **Cloud & Infrastructure as Code (learning):** Terraform, Kubernetes, AWS
 - **Infrastructure:** Linux, Docker, Networking, TLS/HTTPS, SSH, systemd
 - **CI/CD & Automation:** GitHub Actions, Git, Shell Scripting
-- **Languages:** C, C++, Python, Bash
-- **Languages (spoken):** Portuguese (native), English, Spanish (fluent)
+- **Programming Languages:** C, C++, Python, Bash
+- **Spoken Languages:** Portuguese (native), English (fluent), Spanish (fluent)
 
 ## PROJECTS
 
@@ -28,7 +28,7 @@ Emerging cloud/infrastructure engineer with a C/C++ foundation from 42 Lisboa, t
 - Built a Terraform module (bpg/proxmox provider) that clones cloud-init templates into three enterprise Linux VMs — AlmaLinux, openSUSE, Ubuntu Server — with DHCP networking and SSH key injection
 
 ### inception — Containerized Web Infrastructure | Docker, NGINX | github.com/garrotini/inception
-- Built a from-scratch WordPress/NGINX/MariaDB stack for 42: 8 containers on custom Alpine Dockerfiles, including Redis, Adminer and Portainer
+- Built a from-scratch WordPress/NGINX/MariaDB stack: 8 containers on custom Alpine Dockerfiles, including Redis, Adminer and Portainer
 - Published only 443 (TLS 1.2/1.3); bridge-network DNS isolates the DB and credentials live in Docker secrets
 
 ### cgarrote.cc — Automated Site Deployment | Hugo, GitHub Actions, GitHub Pages | cgarrote.cc
