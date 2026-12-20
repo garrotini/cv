@@ -12,12 +12,11 @@ Emerging cloud/infrastructure engineer with a C/C++ foundation from 42 Lisboa, t
 
 ## SKILLS
 
-- **Infrastructure:** Linux, Docker, Docker Compose, Networking, TLS/HTTPS, SSH, VPN (Tailscale), UFW (Firewall), Self-Hosting, Automation, Shell Scripting, Systemd
-- **Languages:** C, C++, Bash, Python
-- **CI/CD:** GitHub Actions, GitHub Pages, Hugo
-- **Tools:** git, make, tmux, vim, rsync, ollama, openCode
-- **Currently learning:** Terraform, Podman, Kubernetes, AWS
-- **Languages (spoken):** Portuguese (native), English (fluent), Spanish (fluent)
+- **Cloud & IaC (learning):** Terraform, Kubernetes, AWS
+- **Infrastructure:** Linux, Docker, Networking, TLS/HTTPS, SSH, systemd
+- **CI/CD & Automation:** GitHub Actions, Git, Shell Scripting
+- **Languages:** C, C++, Python, Bash
+- **Languages (spoken):** Portuguese (native), English, Spanish (fluent)
 
 ## PROJECTS
 
@@ -34,10 +33,6 @@ Emerging cloud/infrastructure engineer with a C/C++ foundation from 42 Lisboa, t
 ### cgarrote.cc — Automated Site Deployment | Hugo, GitHub Actions, GitHub Pages | cgarrote.cc
 - Push to main builds and deploys the Hugo site to GitHub Pages through GitHub Actions; custom domain with enforced HTTPS, Hugo version pinned so CI matches local
 
-### minishell — Unix Shell in C | C, POSIX | github.com/garrotini/minishell
-- 42 school group project: built the lexer and parser of a simplified Bash clone — pipelines, redirections, heredocs, expansion, quoting, signals
-- Working knowledge of process management, file descriptors and exit-code semantics, the core of Linux service behavior
-
 ## EXPERIENCE
 
 **Musician — Double Bass, Electric Bass, Composition** | Freelance | Portugal & International | Holland America Line | 2010–Present
@@ -50,7 +45,7 @@ Emerging cloud/infrastructure engineer with a C/C++ foundation from 42 Lisboa, t
 ## EDUCATION
 
 **42 LISBOA** | Lisbon — 2024–Present
-Software engineering Common Core: C, C++, Linux/system administration, networking, group projects under peer evaluation
+Software engineering Common Core
 
 **ESMAE — Instituto Politécnico do Porto** | 2012–2016
 Bachelor of Music — Jazz Double Bass

@@ -3,9 +3,9 @@
 % Based off of: https://github.com/sb2nov/resume
 %------------------------
 
-\documentclass[a4paper,10pt]{article}
+\documentclass[a4paper,11pt]{article}
 
-\usepackage[a4paper,left=12.7mm,right=12.7mm,top=12.7mm,bottom=12.7mm]{geometry}
+\usepackage[a4paper,left=10mm,right=10mm,top=10mm,bottom=10mm]{geometry}
 
 \usepackage{latexsym}
 \usepackage{titlesec}
@@ -26,7 +26,7 @@
 \renewcommand{\footrulewidth}{0pt}
 
 % Margins handled by geometry (A4)
-\linespread{1.15}
+\linespread{1.05}
 
 \urlstyle{same}
 
@@ -36,8 +36,8 @@
 
 % Sections formatting
 \titleformat{\section}{
-  \vspace{-8pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+  \vspace{0pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{0pt}]
 
 % Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
@@ -101,12 +101,11 @@
 \section{Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Infrastructure}{: Linux, Docker, Docker Compose, Networking, TLS/HTTPS, SSH, VPN (Tailscale), UFW (Firewall), Self-Hosting, Automation, Shell Scripting, Systemd} \\
-     \textbf{Languages}{: C, C++, Bash, Python} \\
-     \textbf{CI/CD}{: GitHub Actions, GitHub Pages, Hugo} \\
-     \textbf{Tools}{: git, make, tmux, vim, rsync, ollama, openCode} \\
-     \textbf{Currently learning}{: Terraform, Podman, Kubernetes, AWS} \\
-     \textbf{Languages (spoken)}{: Portuguese (native), English (fluent), Spanish (fluent)}
+     \textbf{Cloud \& IaC (learning)}{: Terraform, Kubernetes, AWS} \\
+     \textbf{Infrastructure}{: Linux, Docker, Networking, TLS/HTTPS, SSH, systemd} \\
+     \textbf{CI/CD \& Automation}{: GitHub Actions, Git, Shell Scripting} \\
+     \textbf{Languages}{: C, C++, Python, Bash} \\
+     \textbf{Languages (spoken)}{: Portuguese (native), English, Spanish (fluent)}
     }}
  \end{itemize}
 
@@ -121,7 +120,7 @@
           \resumeItemListEnd
 
       \resumeProjectHeading
-          {\textbf{homelab-tf --- Terraform-Managed Proxmox Lab} $|$ \emph{Terraform, Proxmox, Cloud-Init}}{\href{https://github.com/garrotini/homelab-tf}{github.com/garrotini/homelab-tf}}
+          {\textbf{homelab-tf --- Terraform-Managed Proxmox Lab} $|$ \emph{Terraform}}{\href{https://github.com/garrotini/homelab-tf}{github.com/garrotini/homelab-tf}}
           \resumeItemListStart
             \resumeItem{Built a Terraform module (bpg/proxmox provider) that clones cloud-init templates into three enterprise Linux VMs --- AlmaLinux, openSUSE, Ubuntu Server --- with DHCP networking and SSH key injection}
           \resumeItemListEnd
@@ -137,13 +136,6 @@
           {\textbf{cgarrote.cc --- Automated Site Deployment} $|$ \emph{Hugo, GitHub Actions, GitHub Pages}}{\href{https://cgarrote.cc}{cgarrote.cc}}
           \resumeItemListStart
             \resumeItem{Push to main builds and deploys the Hugo site to GitHub Pages through GitHub Actions; custom domain with enforced HTTPS, Hugo version pinned so CI matches local}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-          {\textbf{minishell --- Unix Shell in C} $|$ \emph{C, POSIX}}{\href{https://github.com/garrotini/minishell}{github.com/garrotini/minishell}}
-          \resumeItemListStart
-            \resumeItem{42 school group project: built the lexer and parser of a simplified Bash clone --- pipelines, redirections, heredocs, expansion, quoting, signals}
-            \resumeItem{Working knowledge of process management, file descriptors and exit-code semantics, the core of Linux service behavior}
           \resumeItemListEnd
 
     \resumeSubHeadingListEnd
@@ -175,9 +167,6 @@
     \resumeSubheading
       {42 Lisboa}{Lisbon, Portugal}
       {Software Engineering --- Common Core}{2024 -- Present}
-      \resumeItemListStart
-        \resumeItem{C, C++, Linux/system administration, networking; group projects under peer evaluation}
-      \resumeItemListEnd
     \resumeSubheading
       {ESMAE --- Instituto Polit\'ecnico do Porto}{Porto, Portugal}
       {Bachelor of Music --- Jazz Double Bass}{2012 -- 2016}
