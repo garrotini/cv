@@ -8,7 +8,7 @@ cgarrote92@gmail.com | cgarrote.cc | github.com/garrotini | linkedin.com/in/garr
 
 ## SUMMARY
 
-Emerging cloud/infrastructure engineer with a C/C++ foundation from 42 Lisboa, targeting DevOps/SRE roles. Hands-on experience running Linux-based container stacks, automating deployments with GitHub Actions, and provisioning infrastructure with Terraform on AWS and Proxmox. Currently deepening Kubernetes, web and backend skills.
+Emerging cloud/infrastructure engineer with a C/C++ foundation from 42 Lisboa, targeting DevOps/SRE roles. Hands-on experience running Linux-based container stacks, automating deployments with GitHub Actions, and provisioning infrastructure with Terraform on AWS and Proxmox. Currently levelling up on Kubernetes: Deployments, Services and readiness/liveness probes.
 
 ## SKILLS
 
@@ -21,7 +21,8 @@ Emerging cloud/infrastructure engineer with a C/C++ foundation from 42 Lisboa, t
 ## PROJECTS
 
 ### devops-challenge — Containerized Python App | AWS, Kubernetes, Terraform | [github.com/garrotini/devops-challenge](https://github.com/garrotini/devops-challenge/tree/intern-task-terraform)
-- Take-home challenge for Atomity HQ: containerized a Python HTTP service (Dockerfile, Kubernetes Deployment/Service with readiness and liveness probes), then provisioned an AWS EC2 host that boots the same image via cloud-init as a systemd-managed container
+- Containerized a Python HTTP service (Dockerfile, k8s Deployment/Service with readiness and liveness probes)
+- Then provisioned an AWS EC2 host that boots the same image via cloud-init as a systemd-managed container
 
 ### homelab-tf — Terraform-Managed Proxmox Lab | Terraform, Proxmox, Cloud-Init | github.com/garrotini/homelab-tf
 - Built a Terraform module (bpg/proxmox provider) that clones cloud-init templates into three enterprise Linux VMs — AlmaLinux, openSUSE, Ubuntu Server — with DHCP networking and SSH key injection
